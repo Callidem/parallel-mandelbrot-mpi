@@ -1,0 +1,241 @@
+Job ID: 29045
+Start: Fri Nov 21 07:36:55 -03 2025
+Partition: LAD_geral
+Allocated nodes: 2
+Allocated tasks (physical): 32
+Physical cores per node assumed: 16
+============================================
+Serial run
+SERIAL time: 1480.586378527s
+
+============================================
+1) SEM Hyper-Threading (1 proc/núcleo físico)
+============================================
+
+[sem_HT] np=2 nodes=1 | 1 proc/core físico (sem oversubscribe)
+TIME: 1481.211956476s
+
+[sem_HT] np=4 nodes=1 | 1 proc/core físico (sem oversubscribe)
+TIME: 927.983684053s
+
+[sem_HT] np=6 nodes=1 | 1 proc/core físico (sem oversubscribe)
+TIME: 633.245634728s
+
+[sem_HT] np=8 nodes=1 | 1 proc/core físico (sem oversubscribe)
+TIME: 488.310732278s
+
+[sem_HT] np=10 nodes=1 | 1 proc/core físico (sem oversubscribe)
+TIME: 379.329276197s
+
+[sem_HT] np=12 nodes=1 | 1 proc/core físico (sem oversubscribe)
+TIME: 549.377907732s
+
+[sem_HT] np=14 nodes=1 | 1 proc/core físico (sem oversubscribe)
+TIME: 298.233787841s
+
+[sem_HT] np=16 nodes=1 | 1 proc/core físico (sem oversubscribe)
+TIME: 629.544986690s
+
+[sem_HT] np=18 nodes=2 | 1 proc/core físico em 2 nós
+TIME: 1644.061815862s
+
+[sem_HT] np=20 nodes=2 | 1 proc/core físico em 2 nós
+TIME: 777.527512266s
+
+[sem_HT] np=22 nodes=2 | 1 proc/core físico em 2 nós
+TIME: 247.645739238s
+
+[sem_HT] np=24 nodes=2 | 1 proc/core físico em 2 nós
+TIME: 249.573179935s
+
+[sem_HT] np=26 nodes=2 | 1 proc/core físico em 2 nós
+TIME: 175.604921472s
+
+[sem_HT] np=28 nodes=2 | 1 proc/core físico em 2 nós
+TIME: 356.816299165s
+
+[sem_HT] np=30 nodes=2 | 1 proc/core físico em 2 nós
+TIME: 329.594997287s
+
+[sem_HT] np=32 nodes=2 | 1 proc/core físico em 2 nós
+TIME: 293.087113189s
+
+============================================
+2) COM Hyper-Threading (2 proc/núcleo físico)
+============================================
+
+[com_HT] np=2 nodes=1 | 2 proc/core (HT) em 1 nó
+TIME: 1481.264074165s
+
+[com_HT] np=4 nodes=1 | 2 proc/core (HT) em 1 nó
+TIME: 926.691951013s
+
+[com_HT] np=6 nodes=1 | 2 proc/core (HT) em 1 nó
+TIME: 633.172652284s
+
+[com_HT] np=8 nodes=1 | 2 proc/core (HT) em 1 nó
+TIME: 478.906732990s
+
+[com_HT] np=10 nodes=1 | 2 proc/core (HT) em 1 nó
+TIME: 379.980022019s
+
+[com_HT] np=12 nodes=1 | 2 proc/core (HT) em 1 nó
+TIME: 314.826858716s
+
+[com_HT] np=14 nodes=1 | 2 proc/core (HT) em 1 nó
+TIME: 299.006708234s
+
+[com_HT] np=16 nodes=1 | 2 proc/core (HT) em 1 nó
+TIME: 279.038540074s
+
+[com_HT] np=18 nodes=1 | 2 proc/core (HT) em 1 nó
+TIME: 251.507291640s
+
+[com_HT] np=20 nodes=1 | 2 proc/core (HT) em 1 nó
+TIME: 218.578317143s
+
+[com_HT] np=22 nodes=1 | 2 proc/core (HT) em 1 nó
+TIME: 219.497363046s
+
+[com_HT] np=24 nodes=1 | 2 proc/core (HT) em 1 nó
+TIME: 202.720163948s
+
+[com_HT] np=26 nodes=1 | 2 proc/core (HT) em 1 nó
+TIME: 185.397210350s
+
+[com_HT] np=28 nodes=1 | 2 proc/core (HT) em 1 nó
+TIME: 182.142750273s
+
+[com_HT] np=30 nodes=1 | 2 proc/core (HT) em 1 nó
+TIME: 178.305494940s
+
+[com_HT] np=32 nodes=1 | 2 proc/core (HT) em 1 nó
+TIME: 192.008322564s
+
+[com_HT] np=34 nodes=2 | 2 proc/core (HT) em 2 nós
+TIME: 123.031267405s
+
+[com_HT] np=36 nodes=2 | 2 proc/core (HT) em 2 nós
+TIME: 148.438574213s
+
+[com_HT] np=38 nodes=2 | 2 proc/core (HT) em 2 nós
+TIME: 113.740155913s
+
+[com_HT] np=40 nodes=2 | 2 proc/core (HT) em 2 nós
+TIME: 114.467590834s
+
+[com_HT] np=42 nodes=2 | 2 proc/core (HT) em 2 nós
+TIME: 103.312190560s
+
+[com_HT] np=44 nodes=2 | 2 proc/core (HT) em 2 nós
+TIME: 107.026864523s
+
+[com_HT] np=46 nodes=2 | 2 proc/core (HT) em 2 nós
+TIME: 103.960584426s
+
+[com_HT] np=48 nodes=2 | 2 proc/core (HT) em 2 nós
+TIME: 97.041883506s
+
+[com_HT] np=50 nodes=2 | 2 proc/core (HT) em 2 nós
+TIME: 96.439843160s
+
+[com_HT] np=52 nodes=2 | 2 proc/core (HT) em 2 nós
+TIME: 98.171589120s
+
+[com_HT] np=54 nodes=2 | 2 proc/core (HT) em 2 nós
+TIME: 98.343543898s
+
+[com_HT] np=56 nodes=2 | 2 proc/core (HT) em 2 nós
+TIME: 94.601651383s
+
+[com_HT] np=58 nodes=2 | 2 proc/core (HT) em 2 nós
+TIME: 96.948901611s
+
+[com_HT] np=60 nodes=2 | 2 proc/core (HT) em 2 nós
+TIME: 94.703617554s
+
+[com_HT] np=62 nodes=2 | 2 proc/core (HT) em 2 nós
+TIME: 95.860331039s
+
+[com_HT] np=64 nodes=2 | 2 proc/core (HT) em 2 nós
+TIME: 95.842004969s
+
+============================================
+3) OVERSUBSCRIBE SEM HT (mais proc que núcleos físicos)
+   (time-sharing puro, NÃO paralelismo físico)
+============================================
+
+[over_noHT] np=18 nodes=2 | oversubscribe sem HT em 2 nós (até 32 físicos)
+TIME: 1620.941093026s
+
+[over_noHT] np=20 nodes=2 | oversubscribe sem HT em 2 nós (até 32 físicos)
+TIME: 283.472131949s
+
+[over_noHT] np=22 nodes=2 | oversubscribe sem HT em 2 nós (até 32 físicos)
+TIME: 242.939314508s
+
+[over_noHT] np=24 nodes=2 | oversubscribe sem HT em 2 nós (até 32 físicos)
+TIME: 448.100167719s
+
+[over_noHT] np=26 nodes=2 | oversubscribe sem HT em 2 nós (até 32 físicos)
+TIME: 263.502406517s
+
+[over_noHT] np=28 nodes=2 | oversubscribe sem HT em 2 nós (até 32 físicos)
+TIME: 357.682112551s
+
+[over_noHT] np=30 nodes=2 | oversubscribe sem HT em 2 nós (até 32 físicos)
+TIME: 161.908549379s
+
+[over_noHT] np=32 nodes=2 | oversubscribe sem HT em 2 nós (até 32 físicos)
+TIME: 144.859099881s
+
+[over_noHT] np=34 nodes=2 | oversubscribe pesado sem HT em 2 nós
+TIME: 129.770418182s
+
+[over_noHT] np=36 nodes=2 | oversubscribe pesado sem HT em 2 nós
+TIME: 134.032641924s
+
+[over_noHT] np=38 nodes=2 | oversubscribe pesado sem HT em 2 nós
+TIME: 124.666872842s
+
+[over_noHT] np=40 nodes=2 | oversubscribe pesado sem HT em 2 nós
+TIME: 108.875674703s
+
+[over_noHT] np=42 nodes=2 | oversubscribe pesado sem HT em 2 nós
+TIME: 115.792658765s
+
+[over_noHT] np=44 nodes=2 | oversubscribe pesado sem HT em 2 nós
+TIME: 105.416211150s
+
+[over_noHT] np=46 nodes=2 | oversubscribe pesado sem HT em 2 nós
+TIME: 104.686435558s
+
+[over_noHT] np=48 nodes=2 | oversubscribe pesado sem HT em 2 nós
+TIME: 109.824674018s
+
+[over_noHT] np=50 nodes=2 | oversubscribe pesado sem HT em 2 nós
+TIME: 95.647369444s
+
+[over_noHT] np=52 nodes=2 | oversubscribe pesado sem HT em 2 nós
+TIME: 104.100303996s
+
+[over_noHT] np=54 nodes=2 | oversubscribe pesado sem HT em 2 nós
+TIME: 93.355873286s
+
+[over_noHT] np=56 nodes=2 | oversubscribe pesado sem HT em 2 nós
+TIME: 96.023707980s
+
+[over_noHT] np=58 nodes=2 | oversubscribe pesado sem HT em 2 nós
+TIME: 90.629450351s
+
+[over_noHT] np=60 nodes=2 | oversubscribe pesado sem HT em 2 nós
+TIME: 95.813530202s
+
+[over_noHT] np=62 nodes=2 | oversubscribe pesado sem HT em 2 nós
+TIME: 96.155648595s
+
+[over_noHT] np=64 nodes=2 | oversubscribe pesado sem HT em 2 nós
+TIME: 92.574812159s
+
+End: Fri Nov 21 14:21:24 -03 2025
+Saved: /home/fppd3207/parallel-mandelbrot-mpi/results_29045.txt

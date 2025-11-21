@@ -1,0 +1,161 @@
+Job ID: 29010
+Data/Hora início: Thu Nov 20 21:16:56 -03 2025
+Nós alocados: 2
+============================================
+Execução serial
+Tempo serial: 1480.472465970s
+
+============================================
+Testes SEM Hyper-Threading
+============================================
+
+[sem_HT] np=2, nós=1
+Tempo: 1481.024838302s
+
+[sem_HT] np=4, nós=1
+Tempo: 926.126810851s
+
+[sem_HT] np=6, nós=1
+Tempo: 633.254269363s
+
+[sem_HT] np=8, nós=1
+Tempo: 478.933918632s
+
+[sem_HT] np=10, nós=1
+Tempo: 378.830132823s
+
+[sem_HT] np=12, nós=1
+Tempo: 562.494897485s
+
+[sem_HT] np=14, nós=1
+Tempo: 715.149743321s
+
+[sem_HT] np=16, nós=1
+Tempo: 276.955639502s
+
+[sem_HT] np=18, nós=2
+Tempo: 1292.261629177s
+
+[sem_HT] np=20, nós=2
+Tempo: 744.406706890s
+
+[sem_HT] np=22, nós=2
+Tempo: 610.822571882s
+
+[sem_HT] np=24, nós=2
+Tempo: 447.836996308s
+
+[sem_HT] np=26, nós=2
+Tempo: 179.668795120s
+
+[sem_HT] np=28, nós=2
+Tempo: 168.420385753s
+
+[sem_HT] np=30, nós=2
+Tempo: 329.612197545s
+
+[sem_HT] np=32, nós=2
+Tempo: 148.179933889s
+
+============================================
+Testes COM Hyper-Threading
+============================================
+
+[com_HT] np=2, nós=1
+Tempo: 1480.923186206s
+
+[com_HT] np=4, nós=1
+Tempo: 926.458635030s
+
+[com_HT] np=6, nós=1
+Tempo: 633.919458116s
+
+[com_HT] np=8, nós=1
+Tempo: 478.526943920s
+
+[com_HT] np=10, nós=1
+Tempo: 379.431598744s
+
+[com_HT] np=12, nós=1
+Tempo: 544.966073346s
+
+[com_HT] np=14, nós=1
+Tempo: 710.068087497s
+
+[com_HT] np=16, nós=1
+Tempo: 626.590618487s
+
+[com_HT] np=18, nós=1
+Tempo: 326.805141833s
+
+[com_HT] np=20, nós=1
+Tempo: 226.277577667s
+
+[com_HT] np=22, nós=1
+Tempo: 202.380093267s
+
+[com_HT] np=24, nós=1
+Tempo: 210.922752525s
+
+[com_HT] np=26, nós=1
+Tempo: 194.613033567s
+
+[com_HT] np=28, nós=1
+Tempo: 183.828001139s
+
+[com_HT] np=30, nós=1
+Tempo: 180.715806641s
+
+[com_HT] np=32, nós=1
+Tempo: 180.425328777s
+
+[com_HT] np=34, nós=2
+Tempo: 126.113146041s
+
+[com_HT] np=36, nós=2
+Tempo: 180.910446481s
+
+[com_HT] np=38, nós=2
+Tempo: 115.739564440s
+
+[com_HT] np=40, nós=2
+Tempo: 125.371546942s
+
+[com_HT] np=42, nós=2
+Tempo: 106.304293125s
+
+[com_HT] np=44, nós=2
+Tempo: 105.478325921s
+
+[com_HT] np=46, nós=2
+Tempo: 102.282109351s
+
+[com_HT] np=48, nós=2
+Tempo: 98.720556772s
+
+[com_HT] np=50, nós=2
+Tempo: 102.898139299s
+
+[com_HT] np=52, nós=2
+Tempo: 94.650701369s
+
+[com_HT] np=54, nós=2
+Tempo: 95.538808337s
+
+[com_HT] np=56, nós=2
+Tempo: 92.761074526s
+
+[com_HT] np=58, nós=2
+Tempo: 96.547428646s
+
+[com_HT] np=60, nós=2
+Tempo: 92.868222800s
+
+[com_HT] np=62, nós=2
+Tempo: 92.019806806s
+
+[com_HT] np=64, nós=2
+Tempo: 97.617265585s
+
+Data/Hora fim: Fri Nov 21 02:51:24 -03 2025
+Resultados salvos em: /home/fppd3207/parallel-mandelbrot-mpi/results_29010.txt

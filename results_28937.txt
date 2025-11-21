@@ -1,0 +1,24 @@
+Job ID: 28937
+Data/Hora início: Thu Nov 20 11:34:51 -03 2025
+Nós alocados: 2
+============================================
+Execução serial
+Tempo serial: .003394591s
+
+============================================
+Testes SEM Hyper-Threading
+============================================
+
+[sem_HT] np=2, nós=1
+Tempo: 1481.102550723s
+
+[sem_HT] np=4, nós=1
+Tempo: 928.178138822s
+
+[sem_HT] np=6, nós=1
+Tempo: 634.192150235s
+
+[sem_HT] np=8, nós=1
+Tempo: 478.630836077s
+
+[sem_HT] np=10, nós=1
