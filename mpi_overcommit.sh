@@ -2,8 +2,7 @@
 #SBATCH --job-name=mpi_test_cases
 #SBATCH --partition=LAD_geral
 #SBATCH --nodes=2
-#SBATCH --ntasks=32
-#SBATCH --ntasks-per-node=16
+#SBATCH --ntasks=32              # 2 nós * 16 físicos
 #SBATCH --cpus-per-task=1
 #SBATCH --time=08:00:00
 #SBATCH --output=output_%j.log
@@ -47,22 +46,36 @@ run_mpi() {
 
     case "$label" in
       sem_HT)
-        # 1 por núcleo físico, sem oversubscribe
-        srun -N "$nodes" -n "$np" --ntasks-per-core=1 ./mandelbrot_mpi
+        # sem oversubscribe: 1 proc por core físico
+        # distribuição em blocos por nó + bind em cores
+        srun --mpi=pmix -N "$nodes" -n "$np" \
+             --distribution=block:block \
+             --cpu-bind=cores \
+             ./mandelbrot_mpi
         ;;
       com_HT)
-        # 2 por núcleo físico (HT), permite overcommit
-        srun -N "$nodes" -n "$np" --ntasks-per-core=2 --overcommit ./mandelbrot_mpi
+        # com HT: 2 proc por core físico (overcommit)
+        # sem binding pra não travar PMIx
+        srun --mpi=pmix -N "$nodes" -n "$np" \
+             --ntasks-per-core=2 --overcommit \
+             --cpu-bind=none \
+             ./mandelbrot_mpi
         ;;
       over_noHT)
-        # oversubscribe sem HT: declara 1 por core, mas deixa overcommit
-        srun -N "$nodes" -n "$np" --ntasks-per-core=1 --overcommit ./mandelbrot_mpi
+        # oversubscribe sem HT (time-sharing)
+        srun --mpi=pmix -N "$nodes" -n "$np" \
+             --ntasks-per-core=1 --overcommit \
+             --cpu-bind=none \
+             ./mandelbrot_mpi
         ;;
     esac
 
     end=$(date +%s.%N)
     elapsed=$(echo "$end - $start" | bc)
     echo "TIME: ${elapsed}s" | tee -a "$RESULTS_FILE"
+
+    # dá um respiro curto pro SLURM/PMIx entre steps
+    sleep 1
 }
 
 echo "" | tee -a "$RESULTS_FILE"
@@ -94,17 +107,12 @@ done
 echo "" | tee -a "$RESULTS_FILE"
 echo "============================================" | tee -a "$RESULTS_FILE"
 echo "3) OVERSUBSCRIBE SEM HT (mais proc que núcleos físicos)" | tee -a "$RESULTS_FILE"
-echo "   (time-sharing puro, NÃO paralelismo físico)" | tee -a "$RESULTS_FILE"
 echo "============================================" | tee -a "$RESULTS_FILE"
 
-# Aqui faz sentido testar só onde passa do físico
 for ((np=18; np<=64; np+=2)); do
-    if (( np <= CORES_FISICOS )); then
-        run_mpi "$np" 1 over_noHT "oversubscribe sem HT em 1 nó"
-    elif (( np <= 2*CORES_FISICOS )); then
-        run_mpi "$np" 2 over_noHT "oversubscribe sem HT em 2 nós (até 32 físicos)"
+    if (( np <= 2*CORES_FISICOS )); then
+        run_mpi "$np" 2 over_noHT "oversubscribe sem HT em 2 nós"
     else
-        # acima de 32 físicos, continua 2 nós mas oversubscrevendo mais ainda
         run_mpi "$np" 2 over_noHT "oversubscribe pesado sem HT em 2 nós"
     fi
 done
